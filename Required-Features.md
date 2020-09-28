@@ -21,7 +21,7 @@
 ## Tasks ## 
 <br> 
 - [ ] Create a task
-   - [ ]Create a note, within our task
+   - [ ] Create a note, within our task
 -- Assign the task to a specific list
 -- Set a due date
 * Edit/Update a task
@@ -45,5 +45,4 @@
 * Keep track of number of completed tasks
 * Record time/date of completion of a task
 
-- [ ] An uncompleted task
-              - [ ] A subtask
+
