@@ -20,8 +20,8 @@
 
 ## Tasks ## 
 <br> 
-[] Create a task
-    []Create a note, within our task
+- [ ] Create a task
+   - [ ]Create a note, within our task
 -- Assign the task to a specific list
 -- Set a due date
 * Edit/Update a task
