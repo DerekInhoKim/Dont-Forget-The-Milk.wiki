@@ -1,9 +1,6 @@
-#  Required Features #
-<br>
-
-
 ## Login page ##
 <br>
+
 * Sign up for new users
 * Sign in for returning users
 
