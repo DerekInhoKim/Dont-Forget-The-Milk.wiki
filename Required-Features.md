@@ -7,6 +7,7 @@
 
 ## Users
 * Default Personal & Work list
+* Basic Personal Profile
 
 ## Search functionality
 * By keyword
