@@ -7,6 +7,7 @@
 ## Users ##
 <br>
 
+* Static inbox that cannot be changed, set to default list for new user
 * Default Personal & Work list
 * Basic Personal Profile
 
