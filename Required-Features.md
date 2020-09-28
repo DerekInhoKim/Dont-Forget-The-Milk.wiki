@@ -1,23 +1,25 @@
 #  Required Features #
+<br>
 
 
 ## Login page ##
+<br>
 * Sign up for new users
 * Sign in for returning users
 
 ## Users ##
+<br>
 * Default Personal & Work list
 * Basic Personal Profile
 
 ## Search functionality ##
+<br>
 * By keyword
 * Tasks
 * Lists
 
 ## Tasks ## 
-
 <br> 
-
 [] Create a task
     []Create a note, within our task
 -- Assign the task to a specific list
@@ -30,6 +32,7 @@
 
 
 ## Lists ##
+<br>
 * Create a list
 * Edit/Update a list
 - Add a task
@@ -37,6 +40,7 @@
 * Delete a list
 
 ## List Summary ##
+<br>
 * Keep track of number of tasks
 * Keep track of number of completed tasks
 * Record time/date of completion of a task
