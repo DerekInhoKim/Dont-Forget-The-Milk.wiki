@@ -16,9 +16,9 @@
 
 ## Tasks
 * Create a task
-- Create a note, within our task
-- Assign the task to a specific list
-- Set a due date
+-- Create a note, within our task
+-- Assign the task to a specific list
+-- Set a due date
 * Edit/Update a task
 - Mark the task as complete/incomplete
 - Edit the due date
