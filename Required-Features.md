@@ -44,3 +44,6 @@
 * Keep track of number of tasks
 * Keep track of number of completed tasks
 * Record time/date of completion of a task
+
+- [ ] An uncompleted task
+              - [ ] A subtask
