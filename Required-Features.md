@@ -1,21 +1,22 @@
 ## Login page ##
+
 <br>
 
 * Sign up for new users
 * Sign in for returning users
 
 ## Users ##
+
 <br>
 
 * Static inbox that cannot be changed, set to default list for new user
   * Inbox cannot be deleted
   * Inbox is set to the default, if tasks are not assigned a list
-* Static trash that cannot be changed
-  * Tasks that are deleted will be listed in trash
 * Default Personal & Work list
 * Basic Personal Profile
 
 ## Search functionality ##
+
 <br>
 
 * By keyword
@@ -23,6 +24,7 @@
 * Lists
 
 ## Tasks ## 
+
 <br> 
 
 * Create a task
@@ -37,6 +39,7 @@
 
 
 ## Lists ##
+
 <br>
 
 * Create a list
@@ -46,6 +49,7 @@
 * Delete a list
 
 ## List Summary ##
+
 <br>
 
 * Keep track of number of tasks
