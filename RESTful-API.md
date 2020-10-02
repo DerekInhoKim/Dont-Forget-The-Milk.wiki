@@ -1,5 +1,5 @@
 | Path | HTTP Verb | Meaning| Templates |
-|------|-----------|--------|
+|------|-----------|--------|-----------|
 | /users/ | POST | Create a new user and insert into our users table, logs in the user, handle errors gracefully | Display sign-up.pug |
 | /users/token/ | POST | Upon successful login create a token, saves the user token to the local storage, redirect to the home page, display a welcome message including the username that persists after login is successful, handle errors gracefully | |
 | /users/userId/lists | GET | Get an HTML-based list of all of our user's lists | | 
