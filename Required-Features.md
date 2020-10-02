@@ -5,6 +5,8 @@
 * Sign up for new users
 * Sign in for returning users
 
+* Create a demo user to demo the site
+
 ## Users ##
 
 <br>
