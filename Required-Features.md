@@ -11,9 +11,9 @@
 
 <br>
 
-* Static inbox that cannot be changed, set to default list for new user
-  * Inbox cannot be deleted
-  * Inbox is set to the default, if tasks are not assigned a list
+* Static All Tasks that cannot be changed, set to default list for new user
+  * All Tasks cannot be deleted
+  * All Tasks is set to the default, if tasks are not assigned a list
 * Default Personal & Work list
 * Basic Personal Profile
 
