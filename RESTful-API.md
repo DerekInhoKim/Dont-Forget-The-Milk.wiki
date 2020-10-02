@@ -1,7 +1,7 @@
 | Path | HTTP Verb | Meaning|
 |------|-----------|--------|
 | /users/ | POST | Create a new user and insert into our users table, logs in the user, handle errors gracefully |
-| /users/token/ | POST | upon successful login create a token, saves the user token to the local storage, redirect to the home page, display a welcome message including the username that persists after login is successful, handle errors gracefully |
+| /users/token/ | POST | Upon successful login create a token, saves the user token to the local storage, redirect to the home page, display a welcome message including the username that persists after login is successful, handle errors gracefully |
 | /users/userId/lists | GET | Get an HTML-based list of all of our user's lists |
 | /users/userId/lists | POST | Create a new list, new list must be associated with current user |
 | /users/userId/lists/listId | GET | Display list.Id with all tasks associated with this list |
