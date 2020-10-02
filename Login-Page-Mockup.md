@@ -1,1 +1,1 @@
-![Login Page Mockup](https://imgur.com/j9FwKOz)
+![Login Page Mockup](https://imgur.com/j9FwKOz.png)
