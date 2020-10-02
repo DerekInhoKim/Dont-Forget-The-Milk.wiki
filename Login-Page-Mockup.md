@@ -1,1 +1,0 @@
-[loginPage](https://imgur.com/j9FwKOz)
